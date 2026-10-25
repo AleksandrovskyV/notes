@@ -10,6 +10,10 @@ _cmdread $TEMP/temp.cmd_
 
 <br><br>
 
+энд оф корс > [procegen](https://procegen.konstantinmagnus.de/)
+
+<br><br>
+
 ## Wrangles
 
 Весь код написанный внутри этих ребят "вроде" уровнем "выше" обёрнут в функцию
