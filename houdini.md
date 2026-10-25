@@ -1,6 +1,8 @@
-<br>
+<br><br>
 
 _и начать предстоит c базы..._
+
+<br>
 
 Paste in HScript Textport from <strong>.hiplc</strong> project:  
 _opscript -G -r / > $TEMP/temp.cmd_  
@@ -8,7 +10,7 @@ _opscript -G -r / > $TEMP/temp.cmd_
 Paste in HScript Textport from <strong>.hip</strong> project:  
 _cmdread $TEMP/temp.cmd_  
 
-<br><br>
+<br>
 
 энд оф корс > [procegen](https://procegen.konstantinmagnus.de/)
 
