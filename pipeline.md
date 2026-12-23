@@ -2,12 +2,12 @@
 ### _( рабочий процесс... )_ 
 
 Движение "объекта" по UV карте триангулированного меша.  
-&nbsp;\* Object Movement System based on a Trimesh's UV Channel...  
+\* Object Movement System based on a Trimesh's UV Channel...  
 
 <table>
   <tr>
-    <td><strong>Cinema 4D ></td>
-    <td><strong>Houdini   > &nbsp;&nbsp; </strong></td>
+    <td><strong>Cinema 4D &gt;</strong></td>
+    <td><strong>Houdini &gt;</strong></td>
     <td><strong>Unreal Engine</strong></td>
   </tr>
   <tr>
@@ -18,6 +18,7 @@
 </table>
 
 <br>
+
 <details><summary>Предыстория:</summary><br>
 
 Пару лет назад я наткнулся на проект [The Matrix Awakens](https://www.fab.com/listings/4898e707-7855-404b-af0e-a505ee690e68), в основе которого лежал конвеер между Houdini и Unreal Engine. Разработчики выложили исходные файлы и, видимо, чтобы помочь разобраться в этом гигантском массиве данных, дополнили  
