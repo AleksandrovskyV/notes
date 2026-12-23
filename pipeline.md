@@ -335,7 +335,6 @@ UObject<br>
 
 </details>
 
-</details>
 
 ### Cinema 4D:
 
