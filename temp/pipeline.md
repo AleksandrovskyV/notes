@@ -2,7 +2,7 @@
 ### _( рабочий процесс... )_ 
 
 Движение "объекта" по UV карте триангулированного меша.  
-\* Object Movement System based on a Trimesh's UV Channel...  
+&nbsp;\* Object Movement System based on a Trimesh's UV Channel...  
 
 <table>
   <tr>
