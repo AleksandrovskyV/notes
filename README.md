@@ -7,6 +7,7 @@ _&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;зде�
 ### 🔹 00. [INIT](https://aleksandrovskyv.github.io/notes/init)<br>
 ### 🔹 01. [HTML+](https://aleksandrovskyv.github.io/notes/html_plus)<br>
 ### 🔹 02. [C4Docs](https://aleksandrovskyv.github.io/notes/c4docs)<br>
+### 🔹 02. [Houdini Project: Earth Maps](https://aleksandrovskyv.github.io/globe)<br>
 ### 🔹 07. [C4D > Houdini > Unreal Engine](https://aleksandrovskyv.github.io/notes/c4d_houdini_ue)<br>
 ### 🔹 03. [Houdini](https://aleksandrovskyv.github.io/notes/houdini)<br>
 ### 🔹 04. [Gitpub](https://aleksandrovskyv.github.io/notes/gitpub)<br>
